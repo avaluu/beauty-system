@@ -1,0 +1,16 @@
+# 美颜系统依赖包
+# 安装命令: pip install -r requirements.txt
+
+# GUI框架
+PyQt5>=5.15.0
+
+# 图像处理和科学计算
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# 数据库
+PyMySQL>=1.1.0
+
+# 可选：开发工具
+# pytest>=7.0.0  # 单元测试
+# black>=23.0.0   # 代码格式化

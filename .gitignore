@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Images (user data)
+images/*.jpg
+images/*.jpeg
+images/*.png
+images/*.bmp
+!images/.gitkeep
+
+# Haar cascade (downloaded file, users download it themselves)
+haarcascade_frontalface_default.xml
+
+# Logs
+*.log
